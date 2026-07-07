@@ -1,0 +1,28 @@
+core:
+  - all:
+      - changed-files:
+          - any-glob-to-any-file: "lua/nekonight/**"
+          - all-globs-to-all-files:
+              - "!lua/nekonight/groups/**"
+              - "!lua/nekonight/colors/**"
+              - "!lua/nekonight/extra/**"
+
+extras:
+  - changed-files:
+      - any-glob-to-any-file: "lua/nekonight/extra/**"
+
+groups:
+  - changed-files:
+      - any-glob-to-any-file: "lua/nekonight/groups/**"
+
+base:
+  - changed-files:
+      - any-glob-to-any-file:
+          - "lua/nekonight/groups/base.lua"
+          - "lua/nekonight/groups/kinds.lua"
+          - "lua/nekonight/groups/treesitter.lua"
+          - "lua/nekonight/groups/semantic_tokens.lua"
+
+colors:
+  - changed-files:
+      - any-glob-to-any-file: "lua/nekonight/colors/**"
